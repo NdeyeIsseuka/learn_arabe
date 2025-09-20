@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "24587840741",
+    "project_id": "projet-learn-arabe",
+    "storage_bucket": "projet-learn-arabe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24587840741:android:1f29511ca8fbf3db0ef80c",
+        "android_client_info": {
+          "package_name": "com.example.projet_learn_arabe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQpj9PXouh_L_ldmMAZTK8YGxWjFsMEKI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
